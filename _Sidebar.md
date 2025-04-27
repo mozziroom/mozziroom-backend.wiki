@@ -4,7 +4,8 @@
 ### Backend
   - [API Spec](Backend/API-Spec)
     - [User API](Backend/API-Spec/User)
-    - [Product API](Backend/API-Spec/Product)
+    - [Event API](Backend/API-Spec/Event)
+    - [api 추가]
   - [ERD](Backend/ERD)
   - [SequenceDiagram](Backend/SequenceDiagram)
 ### 테스트 & CI/CD
