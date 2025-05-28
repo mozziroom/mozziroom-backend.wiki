@@ -8,6 +8,7 @@
     - [api 추가]
   - [ERD](Docs/ERD)
   - [SequenceDiagram](Docs/SequenceDiagram)
+  - [Code Convention]
 ### 테스트 & CI/CD
   - [테스트 가이드](Testing)
   - [GitHub Actions](CI-CD)
