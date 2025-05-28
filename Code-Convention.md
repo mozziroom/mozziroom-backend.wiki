@@ -1,4 +1,4 @@
-## 1. Dto Naming 
+## 1. DTO Naming 
 **Interface ( controller )**
 - IN  : Request 
 - OUT : Response 
@@ -12,13 +12,13 @@
 - OUT : Info 
 
 ## 2. Entity <-> Domain 
-엔티티 : XXXEntity
+엔티티 : XXXEntity  
 도메인 : XXX
 
 ## 3. Querydsl
 **Infra.XXXJpaRepositoryCustom**
 ```java
-public interface XXXRepositoryCustom {
+public interface XXXRepositoryCustom {   
 }
 ```
 - Querydsl Interface 클래스 
