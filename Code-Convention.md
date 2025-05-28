@@ -2,18 +2,22 @@
 **Interface ( controller )**
 - IN  : Request 
 - OUT : Response 
+<br> 
 
 **Application ( Facade )**
 - IN  : Criteria
 - OUT : Result
+<br> 
 
 **Domain ( Domain )**
 - IN  : Command
 - OUT : Info 
+<br> 
 
 ## 2. Entity, Domain 나누기
 엔티티 : XXXEntity  
 도메인 : XXX
+<br> 
 
 ## 3. Infra Repository 설정 
 **Infra.XXXJpaRepositoryCustom**
@@ -22,8 +26,8 @@ public interface XXXRepositoryCustom {
 }
 ```
 - Querydsl Interface 클래스 
-  
-
+<br> 
+ 
 **Infra.XXXJpaRepositoryCustomImpl**
 ```java
 @Repository
@@ -33,7 +37,8 @@ public class XXXRepositoryCustomImpl implements XXXRepositoryCustom {
     ...
 ```
 - Querydsl Interface 구현 클래스 
-  
+<br> 
+
 
 **Infra.XXXJpaReposiory**
 ```java
@@ -51,11 +56,12 @@ public interface XXXJpaRepository extends JpaRepository<XXXEntity,Long>, XXXRepo
     
     }
 ```
-  
+<br> 
   
 ## Find, Get
 - Find : NULL 반환 가능  
 - Get  : NULL 반환 시 Exception 발생 
+<br> 
   
 ## 계층별 유효성 검증
 - INTERFACE : NULL 체크
