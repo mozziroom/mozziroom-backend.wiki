@@ -22,6 +22,7 @@ public interface XXXRepositoryCustom {
 }
 ```
 - Querydsl Interface 클래스 
+  
 
 **Infra.XXXJpaRepositoryCustomImpl**
 ```java
@@ -32,6 +33,7 @@ public class XXXRepositoryCustomImpl implements XXXRepositoryCustom {
     ...
 ```
 - Querydsl Interface 구현 클래스 
+  
 
 **Infra.XXXJpaReposiory**
 ```java
@@ -49,6 +51,7 @@ public interface XXXJpaRepository extends JpaRepository<XXXEntity,Long>, XXXRepo
     
     }
 ```
+  
   
 ## Find, Get
 - Find : NULL 반환 가능  
